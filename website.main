@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KM MART - Online Shopping</title>
+
+<style>
+/* GENERAL */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #eee;
+}
+
+/* TOP BAR */
+.topbar {
+    background: #131921;
+    color: white;
+    padding: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: silver;
+}
+
+.search-box {
+    flex: 1;
+    margin: 0 20px;
+    display: flex;
+}
+
+.search-box input {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    outline: none;
+}
+
+.search-box button {
+    padding: 10px 20px;
+    background: #febd69;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* NAVIGATION */
+.navbar {
+    background: #232f3e;
+    padding: 10px;
+    display: flex;
+    gap: 20px;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+/* BANNER */
+.banner {
+    background: url('https://via.placeholder.com/1600x400?text=KM+MART+BANNER') center/cover;
+    height: 350px;
+}
+
+/* PRODUCTS GRID */
+.section-title {
+    font-size: 26px;
+    margin: 20px;
+}
+
+.products {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+    gap: 20px;
+    padding: 20px;
+}
+
+.product {
+    background: white;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px #bbb;
+    text-align: center;
+}
+
+.product img {
+    width: 100%;
+    border-radius: 6px;
+}
+
+.product h3 {
+    margin: 10px 0;
+}
+
+.price {
+    font-size: 18px;
+    font-weight: bold;
+    color: green;
+}
+
+.btn {
+    background: #ffa41c;
+    padding: 10px;
+    border: none;
+    margin-top: 10px;
+    cursor: pointer;
+    font-weight: bold;
+    width: 100%;
+    border-radius: 5px;
+}
+
+.btn:hover {
+    background: #ff8f00;
+}
+
+/* FOOTER */
+footer {
+    background: #131921;
+    color: white;
+    padding: 30px;
+    margin-top: 40px;
+    text-align: center;
+}
+</style>
+</head>
+<body>
+
+<!-- TOP BAR -->
+<div class="topbar">
+    <div class="logo">KM MART</div>
+
+    <div class="search-box">
+        <input type="text" placeholder="Search for products...">
+        <button>Search</button>
+    </div>
+
+    <div>
+        <a href="#" style="color:white; margin-right:20px;">Login</a>
+        <a href="#" style="color:white;">Cart</a>
+    </div>
+</div>
+
+<!-- NAV BAR -->
+<div class="navbar">
+    <a href="#">All Categories</a>
+    <a href="#">Mobile Phones</a>
+    <a href="#">Electronics</a>
+    <a href="#">Fashion</a>
+    <a href="#">Home Appliances</a>
+    <a href="#">More</a>
+</div>
+
+<!-- BANNER -->
+<div class="banner"></div>
+
+<!-- PRODUCTS -->
+<h2 class="section-title">Featured Products</h2>
+
+<div class="products">
+    <div class="product">
+        <img src="https://via.placeholder.com/250">
+        <h3>Wireless Earbuds</h3>
+        <p class="price">$29.99</p>
+        <button class="btn" onclick="addToCart('Earbuds')">Add to Cart</button>
+    </div>
+
+    <div class="product">
+        <img src="https://via.placeholder.com/250">
+        <h3>Smart Watch</h3>
+        <p class="price">$49.99</p>
+        <button class="btn" onclick="addToCart('Smart Watch')">Add to Cart</button>
+    </div>
+
+    <div class="product">
+        <img src="https://via.placeholder.com/250">
+        <h3>Bluetooth Speaker</h3>
+        <p class="price">$19.99</p>
+        <button class="btn" onclick="addToCart('Speaker')">Add to Cart</button>
+    </div>
+
+    <div class="product">
+        <img src="https://via.placeholder.com/250">
+        <h3>Gaming Mouse</h3>
+        <p class="price">$14.99</p>
+        <button class="btn" onclick="addToCart('Gaming Mouse')">Add to Cart</button>
+    </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+    © 2025 KM MART — Online Shopping Platform
+</footer>
+
+<script>
+function addToCart(product) {
+    alert(product + " added to cart!");
+}
+</script>
+
+</body>
+</html>
